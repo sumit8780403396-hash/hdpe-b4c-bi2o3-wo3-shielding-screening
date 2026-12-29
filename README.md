@@ -16,5 +16,5 @@ Open analytical dataset and verification workbook accompanying the manuscript:
 * Neutron cross-sections: Sears (1992) thermal data and Kaplan (1989) fast-neutron removal cross-sections
 
 ## Citation
-*(Update with your minted Zenodo DOI after publishing Release v1.0.0)*
+*https://doi.org/10.5281/zenodo.25740670*
 ```[span_1](start_span)[span_1](end_span)
