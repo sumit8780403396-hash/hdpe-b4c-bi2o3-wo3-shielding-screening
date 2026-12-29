@@ -8,8 +8,7 @@ Open analytical dataset and verification workbook accompanying the manuscript:
 
 ## Repository Contents
 * `Shielding_Screening_Workbook.xlsx` — Complete 42-formulation (21 Bi2O3 + 21 WO3, ≤30 vol% filler cap) gamma attenuation, thermal/fast neutron transport, ANSI/ANS-6.4.3 G-P broad-beam buildup, and sequential Halpin–Tsai / Hashin–Shtrikman micromechanical calculations, plus experimental literature validation (MAPE = 0.93%, R² = 0.989).
-* `shielding_analysis.py` — Core analytical calculation and plotting script *(remove line if not uploaded)*.
-* `shielding_journal_upgrade.py` — Publication-grade figure export script *(remove line if not uploaded)*.
+* `shielding_analysis.py` — Core analytical calculation and plotting script.
 
 ## Reference Standards & Data Sources
 * Photon cross-sections: NIST XCOM (Version 1.5, NIST Standard Reference Database 8)
